@@ -1,0 +1,76 @@
+.oneblink-forms-block-editor-shell {
+  min-height: 180px;
+}
+
+.oneblink-forms-block-editor-preview {
+  padding: 20px;
+  border: 1px solid #d8dee9;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #f7f9fc 100%);
+  box-shadow: 0 16px 42px rgba(23, 9, 79, 0.06);
+}
+
+.oneblink-forms-block-editor-preview__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+  color: #5e6880;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.oneblink-forms-block-editor-preview__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.oneblink-forms-block-editor-preview__canvas-wrap {
+  position: relative;
+}
+
+.oneblink-forms-block-editor-preview__canvas {
+  min-height: 240px;
+}
+
+.oneblink-forms-block-editor-preview__canvas:empty::before {
+  content: "Select a saved OneBlink form to preview it here.";
+  display: block;
+  padding: 18px;
+  border: 1px dashed #cbd4e1;
+  border-radius: 12px;
+  color: #5e6880;
+  font-size: 14px;
+}
+
+.oneblink-forms-block-editor-preview__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 14px;
+  border: 0;
+  background: rgba(255, 255, 255, 0.02);
+  cursor: pointer;
+}
+
+.oneblink-forms-block-editor-preview__overlay span {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.78);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.oneblink-forms-block-editor-shell.is-selected .oneblink-forms-block-editor-preview__overlay {
+  display: none;
+}
